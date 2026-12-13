@@ -87,7 +87,7 @@ This GitHub package contains the two 1.0.0 install files and documentation. **Ja
 
 No project licence has been selected yet. See [LICENSE-STATUS.md](LICENSE-STATUS.md) before reusing or redistributing project files.
 
-##IMPORTANT DISCLAIMER!!:
+## IMPORTANT INFORMATION!!:
 
 ## This project's code was created with extensive assistance from AI. None of the artwork, models, textures or other assets are AI-generated, nor will AI-generated assets ever be used in any of my projects.
 
