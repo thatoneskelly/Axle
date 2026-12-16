@@ -1,4 +1,4 @@
-# Axle 1.0.0 — Minecraft 1.2.5
+# Axle — Minecraft 1.2.5
 
 Axle is a Forge/ModLoader mod for **Minecraft 1.2.5**. It expands vanilla wood, stair and slab behaviour, adds matching wooden and wool building blocks, and provides targeted compatibility with selected legacy mods.
 
