@@ -1,0 +1,13 @@
+source_file,method
+"DirectionalLogRenderer.java","private static boolean renderWorldBlockWithAxis(vl vl2, int n, int n2, int n3, pb pb2, int n4) {"
+"DirectionalLogRenderer.java","public static void renderInventoryBlock(vl vl2, pb pb2, int n, int n2) {"
+"CornerStairsRenderer.java","public static boolean renderWorldBlock(vl vl2, ali ali2, int n, int n2, int n3, pb pb2) {"
+"CornerStairsRenderer.java","public static void renderInventoryBlock(vl vl2, pb pb2, int n) {"
+"AxleRedPowerStoneStairsCompatibility.java","private static int resolveBlockIds() {"
+"AxleConfig.java","public static synchronized File load() {"
+"AxleConfig.java","private static void storeProperties(Properties properties, File file) throws IOException {"
+"AxleMixedSlabRenderer.java","public static boolean renderWorldBlock(vl vl2, ali ali2, int n, int n2, int n3, AxleMixedDoubleSlab axleMixedDoubleSlab) {"
+"AxleMixedSlabRenderer.java","private static boolean renderWorldHalf(vl vl2, int n, int n2, int n3, AxleMixedDoubleSlab axleMixedDoubleSlab, int n4, int n5, float f, float f2, float f3, float f4, float f5, float f6) {"
+"AxleMixedSlabRenderer.java","public static void renderInventoryBlock(vl vl2, AxleMixedDoubleSlab axleMixedDoubleSlab, int n) {"
+"AxleMixedSlabRenderer.java","private static void renderInventoryHalf(vl vl2, AxleMixedDoubleSlab axleMixedDoubleSlab, int n, int n2) {"
+"AxleRedPowerStoneSlabs.java","private static int[] resolveBlockIds() {"

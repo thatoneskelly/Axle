@@ -1,0 +1,3 @@
+CFR 0.152
+Input: Axle-1.2.5-Forge-1.0.0.jar and the pp/nr/amh classes from Axle-1.2.5-Prism-JAR-Mod-1.0.0.zip
+Supplied CFR binary SHA-256: f686e8f3ded377d7bc87d216a90e9e9512df4156e75b06c655a16648ae8765b2

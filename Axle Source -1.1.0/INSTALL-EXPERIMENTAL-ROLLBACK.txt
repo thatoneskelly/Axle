@@ -1,0 +1,10 @@
+Axle 1.1.0 — standard restored build
+Minecraft 1.2.5 / Forge 3.4.9.171
+
+Install both components:
+1. Axle-1.2.5-Forge-1.1.0.jar in the instance's mods folder.
+2. Axle-1.2.5-Prism-JAR-Mod-1.1.0.zip as a Prism Launcher JAR Mod.
+
+Use this same standard package in the clean standalone test instance and the target Poly Legacy instance. Do not also install either experimental conditional-overlay ZIP. The Prism ZIP intentionally contains all six third-party compatibility overlays unconditionally.
+
+Keep backups of the instance JAR and config/Axle.cfg before testing. The source ZIP is not installed as a mod.

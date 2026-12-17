@@ -1,0 +1,9 @@
+ThaumCraftCore.class
+amh.class
+eloraam/world/BlockCustomLog.class
+ic2/common/BlockRubWood.class
+ic2/common/ItemTreetap.class
+ic2/common/ItemTreetapElectric.class
+nr.class
+pp.class
+thaumcraft/world/BlockCustomWood.class
