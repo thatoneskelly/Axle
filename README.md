@@ -4,8 +4,9 @@ Axle is a Forge/ModLoader mod for **Minecraft 1.2.5**. It expands vanilla wood, 
 
 Axle is designed around existing Minecraft building rules: block facing, placement side, hit position, metadata, drops and material properties are retained where applicable. New block variants use the vanilla or provider-mod textures; Axle does not require a separate resource pack.
 
-## Warning!:
-- Axle requires BOTH the mod and the JARMod to function properly. Head over to releases to get both.
+## Installation requirement
+
+Axle requires **both** the Forge mod and the companion Minecraft JAR modification. Download both from the [Axle 1.1.0 release](https://github.com/thatoneskelly/Axle/releases/tag/Axle_1.1.0). The JAR modification must be applied by a launcher that supports modifying the Minecraft JAR; it is not another file to put in the `mods` folder.
 
 ## What Axle adds
 
@@ -57,17 +58,18 @@ These are targeted integrations, not a general third-party block conversion syst
 - Minecraft **1.2.5**.
 - Minecraft Forge **3.4.9.171** with FML **2.2.106.176**.
 - Java 8-compatible runtime; the release uses Java 8 bytecode.
-- Prism Launcher (or a compatible launcher that supports applying a JAR Mod ZIP to the Minecraft JAR) for the supplied JAR patch.
+- Prism Launcher or another launcher capable of applying a Minecraft JAR modification ZIP.
 
 The following mods are optional and only needed for their corresponding compatibility features: TreeCapitator, IC2, RedPower 2 World, Thaumcraft and NEI.
 
-## Installation (Prism Launcher/MultiMC)
+## Installation
 
-1. **Duplicate your instance.** Keep your original instance as a backup.
-2. In Prism Launcher, right-click the duplicate and choose **Edit**.
-3. Open **Version** and use **Add to Minecraft.jar** (under the advanced/version actions) to apply `Axle-1.2.5-Prism-JAR-Mod-1.0.0.zip`.
-4. Open the instance's `mods` folder and put `Axle-1.2.5-Forge-1.0.0.jar` inside it.
-5. Launch the instance and check that Axle loads successfully.
+1. **Back up or duplicate your instance.** Keep your original instance and world safe.
+2. Apply `Axle-1.2.5-Prism-JAR-Mod-1.1.0.zip` using your launcher's JAR Mod / Minecraft JAR modification feature. In Prism Launcher, this is available from the instance's **Edit → Version** page.
+3. Put `Axle-1.2.5-Forge-1.1.0.jar` in the instance's `mods` folder.
+4. Launch the instance and check that Axle loads successfully.
+
+The Prism ZIP is a Minecraft JAR modification, **not** a Forge mod. Do not put it in the `mods` folder. The Forge JAR and Prism ZIP are both available from the [1.1.0 release page](https://github.com/thatoneskelly/Axle/releases/tag/Axle_1.1.0).
 
 ## Configuration and existing worlds
 
@@ -75,20 +77,27 @@ Axle creates `config/Axle.cfg` when it first runs. It records block IDs selected
 
 When moving a world to another instance, move its matching `config/Axle.cfg` as well. Back up the world and configuration before changing mod lists or IDs.
 
-## Small disclaimers:
+## Small disclaimers
 
 - Mixed slabs support the vanilla and Axle slab families listed above; arbitrary third-party slabs are not automatically supported.
 - Axle does not include a resource pack or new block textures.
 - With OptiFine HD C6, set `ofNaturalTextures:false` in `optionsof.txt` to prevent Natural Textures from interfering with directional-log texture rotation.
 
-## Release contents
+## Source code and release contents
 
-This GitHub package contains the two 1.0.0 install files and documentation. **Java source is not included in this release package.** A recovered source archive exists separately but is not being presented here as the official buildable source distribution.
+The repository includes the [recovered Axle 1.1.0 source tree](source/1.1.0/), which can be browsed directly on GitHub. The same source package is available as `Axle-1.2.5-Source-1.1.0.zip` under the release assets.
 
-No project licence has been selected yet. See [LICENSE-STATUS.md](LICENSE-STATUS.md) before reusing or redistributing project files.
+The Java source was recovered from tested release binaries using CFR 0.152 and then updated for the 1.1.0 maintenance and NEI hotfix. It is **recovered/decompiled source, not the original development workspace**. The source folder includes build scripts, verification tools, documentation and pinned binary inputs. A rebuild requires the matching Minecraft 1.2.5 / Forge 3.4.9.171 target JAR and the actual NEI 1.3.0.1 API when it is not already present in that target. See [the source build instructions](source/1.1.0/docs/BUILDING.md).
 
-## IMPORTANT INFORMATION!!:
+The current release contains:
 
-## This project's code was created with extensive assistance from AI. None of the artwork, models, textures or other assets are AI-generated, nor will AI-generated assets ever be used in any of my projects.
+- `Axle-1.2.5-Forge-1.1.0.jar` — Forge mod.
+- `Axle-1.2.5-Prism-JAR-Mod-1.1.0.zip` — companion Minecraft JAR modification.
+- `Axle-1.2.5-Source-1.1.0.zip` — recovered source and build materials.
+- `SHA256SUMS.txt` — release asset checksums.
 
-## AI-written code has been extensively reviewed, refined and tested throughout development. Particular attention has been given to code quality, feature reliability, compatibility and maintainability. Final implementations have been tested in-game to verify their intended behaviour.
+No project licence has been granted. See [LICENSE-STATUS.md](LICENSE-STATUS.md) before reusing or redistributing project files.
+
+## Project notes
+
+This project's code was created with extensive assistance from AI. None of the artwork, models, textures or other assets are AI-generated. AI-assisted code has been reviewed and tested throughout development; see the source documentation for recovery and verification limitations.

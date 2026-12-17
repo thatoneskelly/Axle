@@ -2,13 +2,13 @@
 
 ## Scope
 
-This is a corrected replacement for the originally published Axle 1.1.0 Forge JAR. The public version and filenames remain 1.1.0. It fixes the RedPower metadata overload selection in `NEIAxleConfig.refreshRedPowerSlabs()`.
+This is the corrected replacement for the originally published Axle 1.1.0 Forge JAR. The public version and filenames remain 1.1.0. It fixes the RedPower metadata overload selection in `NEIAxleConfig.refreshRedPowerSlabs()`.
 
 ## Build provenance
 
 The original 1.1.0 Forge JAR is used as the base. Its only modified archive member is `NEIAxleConfig.class`, replaced with the class from the previously verified 1.1.1 NEI fix build. That class was compiled by JDK 21 with Java 8 target bytecode against the actual Minecraft 1.2.5 / Forge 3.4.9.171 and NEI 1.3.0.1 APIs. The source archive carries the matching fixed Java source. The original `mod_Axle.class` is retained, so the release identity remains 1.1.0.
 
-The complete 48-source-unit build was not rerun in this environment because the merged Minecraft/Forge target JAR and standalone NEI API archive were not available as local build inputs. Instead, the already-compiled fix class from the verified fix build was transplanted into the original 1.1.0 package, with the following binary checks performed on the resulting artifact.
+The complete 48-source-unit build was not rerun after the class transplant because the merged Minecraft/Forge target JAR and standalone NEI API archive were not available as local build inputs. The transplant was instead checked against the original package, and the fixed class came from the previously verified fix build.
 
 ## Checks performed on the corrected 1.1.0 asset
 
@@ -23,7 +23,7 @@ The complete 48-source-unit build was not rerun in this environment because the 
 | JAR archive integrity | PASS |
 | Source inventory and pinned overlay verification | PASS — `python tools/verify_source.py` |
 
-The build script now checks the compiled bytecode for all three damage-variant call sites and fails the build if any call uses the `ArrayList` overload.
+The source now matches the corrected `NEIAxleConfig.class`. The build script checks the compiled bytecode for all three metadata registration call sites and fails if any uses the `ArrayList` overload.
 
 ## Output SHA-256
 
@@ -32,4 +32,8 @@ The build script now checks the compiled bytecode for all three damage-variant c
 
 ## In-game status
 
-NOT YET USER-TESTED. The corrected package needs a new launch in Poly Legacy with RedPower World, NEI 1.3.0.1 and CodeChickenCore enabled, followed by entering a world. The specific regression to watch for is `Integer cannot be cast to [I` in `NEIUtils.loadItems()`.
+**USER-CONFIRMED WORKING.** After the initial crash report, the user identified that the original and patched Forge JARs shared the same filename and had been mixed between instances. The corrected Axle 1.1.0 Forge JAR subsequently loaded and entered a world in Poly Legacy without the NEI `Integer cannot be cast to [I` crash.
+
+The tested modpack environment included Minecraft 1.2.5, Forge 3.4.9.171, Java 8u51, OptiFine HD C6, NEI 1.3.0.1, CodeChickenCore 0.5.5 and RedPower 2.0pr5b2.
+
+This confirms the reported regression is resolved in the tested setup. It does not establish compatibility with every mod combination or version.
